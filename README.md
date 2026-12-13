@@ -1,3 +1,10 @@
+> [!WARNING]
+> **This project is no longer maintained.**
+> Development has been discontinued and no further updates or fixes will be made.
+>
+> This project has been superseded by [clipdird](https://github.com/hashworks/clipdird).
+> Please use clipdird instead.
+
 # clipdir
 
 Clipdir is a clipboard history manager for wayland. Its workflow is the same as [cliphist][0], but instead of a database it stores each clipboard entry as its own file in a directory. This makes it simple to sync the clipboard history across multiple devices.
